@@ -1,0 +1,19 @@
+Python code by Simone Riva for computing the static structure factor of colloids in weak shear flow according to the formulae derived in my thesis. Adaptive quadrature is used to compute all integrals. The code is organized in jupyter notebooks, each having a different function.
+
+The directory 'Yukawa' contains plots for the Yukawa potential, while 'Hard_sphere' contains plots for the hard-sphere potential, but both can be used for a different purpose changing the starting parameters.
+
+Yukawa_general: General purpose tool for deriving plots of the structure factor in the extensional and compressing quadrants and on average for a given system. The user can set the following parameters in the cell immediately below 'Adaptive quadrature integration', the Péclet number Pe, the coupling constant Gamma, the Debye screening parameter k_d and the volume fraction of particles phi. Once this is done running the whole notebook will give the plots wanted.
+
+Yukawa_peak: Plots of the structure factor around its peak and position and magnitude of the peak. 4 values of Pe must be given.
+
+Yukawa_varying_Pe: Plots of the structure factor for different Péclet numbers. It also calculates the proportionality factors between the curves at different Pe. 4 values of Pe must be given.
+
+Yukawa_varying_Pe_high: Same as the previous one but it contains plots for larger values of Pe by default.
+
+Yukawa_varying_phi: Plots of the equilibrium structure factor at different volume fractions. 3 values of phi must be given.
+
+Yukawa_varying_potential: Plots of the structure factor for different values of the parameters Gamma and k_d. 4 values of k_d are given and the corresponding Gammas are calculated so that the surface potential is constant psi_0=0.010.
+
+HS_peak and HS_varying_Pe: Same as above but for HS potential (the only difference is that Gamma is set to 0)
+
+Further explanations can be found in the comment lines within the code.

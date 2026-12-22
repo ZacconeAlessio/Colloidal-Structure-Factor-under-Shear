@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: Colloidal structure factors under shear
+message: "Please cite the accompanying Physical Review E article."
+authors:
+  - family-names: Riva
+    given-names: Simone
+preferred-citation:
+  type: article
+  title: "Solution to the two-body Smoluchowski equation with shear flow for charge-stabilized colloids at low to moderate Péclet numbers"
+  authors:
+    - family-names: Riva
+      given-names: Simone
+    - family-names: Banetta
+      given-names: Luca
+    - family-names: Zaccone
+      given-names: Alessio
+  journal: Physical Review E
+  volume: 105
+  issue: 5
+  start: "054606"
+  year: 2022
+  doi: 10.1103/PhysRevE.105.054606
