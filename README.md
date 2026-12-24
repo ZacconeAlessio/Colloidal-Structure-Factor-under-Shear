@@ -1,6 +1,6 @@
 # Colloidal structure factors under shear
 
-These eight Python notebooks by **Simone Riva** calculate the static structure factor of dilute colloidal suspensions under simple shear. They use adaptive quadrature to evaluate the solution of the two-body Smoluchowski equation for repulsive Yukawa interactions and hard spheres.
+These eight Python notebooks by **[Simone Riva](https://github.com/SimoneRiva)** calculate the static structure factor of dilute colloidal suspensions under simple shear. They use adaptive quadrature to evaluate the solution of the two-body Smoluchowski equation for repulsive Yukawa interactions and hard spheres.
 
 The distinction between angular sectors matters. At low Péclet number, the leading distortions in the extensional and compressing sectors are linear in Pe and have opposite signs. They cancel in the full angular average, leaving a quadratic dependence on Pe.
 
